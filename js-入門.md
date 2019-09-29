@@ -41,4 +41,12 @@ console.log(a);
 ```js
 const a=777;
 a=999;
+// Uncaught TypeError: Assignment to constant variable.
+```
+
+以下の例は、bの値は変更はされていものの、**再代入**されていないので合法である。
+```js
+const b=[1,2,3];
+b.push(4);
+console.log(b);
 ```
