@@ -162,6 +162,7 @@ const f= abc=>abc+5;
    * undefined
  * オブジェクト値
    * object
+   * function
 
 # 変換ルール
 
