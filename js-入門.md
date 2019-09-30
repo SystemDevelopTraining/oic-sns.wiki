@@ -60,6 +60,7 @@ console.log(b);
 **値**の種類には`number`、`boolean`、`string`、`object`、`undefined`などがある。
 
 ## number
+numberは倍精度 64 bit バイナリ形式 IEEE 754 
 
 ## boolean
 
