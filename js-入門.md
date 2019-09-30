@@ -57,7 +57,7 @@ console.log(b);
 
 **値**(value)とは、**式**(expression)が**評価**(evaluate)されて得られる最終的な結果のことである。
 
-**値**の種類には`number`、`boolean`、`string`、`object`、`undefined`などがある。
+**値**の種類には`number`、`boolean`、`string`、`function`、`object`、`undefined`などがある。
 
 ## number
 `number`は`倍精度 64 bit バイナリ形式 IEEE 754 `。
@@ -95,6 +95,12 @@ false;
 "pp"+"ap";
 ```
 
+## function
+
 ## object
 
 ## undefined
+
+## 変換ルール
+
+## 
