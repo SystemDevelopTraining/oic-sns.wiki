@@ -153,7 +153,15 @@ const f= abc=>abc+5;
 
 ## undefined
 
-# プリミティブ型とオブジェクト型の違い
+# プリミティブ値とオブジェクト値の違い
+ * プリミティブ値
+   * number
+   * boolean
+   * string
+   * null
+   * undefined
+ * オブジェクト値
+   * object
 
 # 変換ルール
 
