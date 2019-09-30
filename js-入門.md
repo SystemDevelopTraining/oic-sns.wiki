@@ -44,8 +44,8 @@ a=999;
 // Uncaught TypeError: Assignment to constant variable.
 ```
 
-以下の例は、bの値は変更はされていものの、**再代入**されていないので合法である。
-このように、jsの`const`の変数は**不変**(immutable)ではないことに気を付けてほしい。
+以下の例は、bの**変数**の**値**は変更はされていものの、**再代入**されていないので合法である。
+このように、jsの`const`の**変数**は**不変**(immutable)ではないことに気を付けてほしい。
 
 ```js
 const b=[1,2,3];
@@ -57,7 +57,7 @@ console.log(b);
 
 **値**(value)とは、**式**(expression)が**評価**(evaluate)されて得られる最終的な結果のことである。
 
-値の種類には`number`、`boolean`、`string`、`object`、`undefined`などがある。
+**値**の種類には`number`、`boolean`、`string`、`object`、`undefined`などがある。
 
 ## number
 
