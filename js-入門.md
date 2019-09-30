@@ -83,9 +83,17 @@ console.log(b);
 true;
 false;
 4==7;
-!0; //0はnumberだが、!演算子により、自動的にfalseに変換され、trueに反転した値になる。
+!0; //0はnumberだが、!演算子により、falseに変換され、trueに反転した値になる。
 ```
 ## string
+
+`string`は**文字列**を表す**値**である。
+
+例
+```js
+"aaabbbccc";
+"pp"+"ap";
+```
 
 ## object
 
