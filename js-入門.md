@@ -60,10 +60,31 @@ console.log(b);
 **値**の種類には`number`、`boolean`、`string`、`object`、`undefined`などがある。
 
 ## number
-numberは倍精度 64 bit バイナリ形式 IEEE 754 
+`number`は`倍精度 64 bit バイナリ形式 IEEE 754 `。
+簡単に言えば`number`は**浮動小数点数**というわけだ。
+
+**C言語**などと違って、**整数**と**実数**で**値**の種類が分けられているわけではないことに注意しよう。
+
+例
+```js
+4444;
+3.14;
+4+5;
+8/3;
+```
 
 ## boolean
 
+真理値を表す値。`true`、`false`どちらかの値をとる。
+主に`if`や、`for`,`while`などの条件分岐に利用する値として利用する。
+
+例
+```js
+true;
+false;
+4==7;
+!0; //0はnumberだが、!演算子により、自動的にfalseに変換され、trueに反転した値になる。
+```
 ## string
 
 ## object
