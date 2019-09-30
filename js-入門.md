@@ -82,8 +82,8 @@ console.log(b);
 ```js
 true;
 false;
-4==7;
-!0; //0はnumberだが、!演算子により、falseに変換され、trueに反転した値になる。
+4===7; // false
+!0; // 0はnumberだが、!演算子により、falseに変換され、trueに反転した値になる。
 ```
 ## string
 
@@ -92,7 +92,8 @@ false;
 例
 ```js
 "aaabbbccc";
-"pp"+"ap";
+"pp"+"ap"; // "ppap"
+String(1+5); // "6"
 ```
 
 ## function
