@@ -115,9 +115,17 @@ function plusFive(abc){
 }
 
 plusFive(75); // 80
+
+//関数は値なので当然変数に代入できる
+const f=plusFive;
+f(10); // 15
 ```
 
 ### ラムダ式
+
+```js
+(abc)=>{return abc+5;};
+```
 
 ### 無名関数
 
