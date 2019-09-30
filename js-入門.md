@@ -108,11 +108,12 @@ String(1+5); // "6"
 まずは、名前付き**関数**からだ。
 
 ```js
-//受け取った値に+5して返す関数
+//受け取った値に+5した値を返す関数
 function plusFive(abc){
    return abc+5;
 }
 
+plusFive(75); // 80
 ```
 
 ## object
