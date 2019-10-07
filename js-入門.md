@@ -160,6 +160,8 @@ const f = function(abc){return abc+5};
 
 ## object
 
+**object**とはキーと値の組を複数持つデータ構造のことである。
+
 ## undefined
 
 # プリミティブ値とオブジェクト値の違い
